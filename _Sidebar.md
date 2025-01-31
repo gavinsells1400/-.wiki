@@ -1,0 +1,10 @@
+yessir
+amigo
+ur
+in 
+da 
+right
+place
+for 
+free
+programs
